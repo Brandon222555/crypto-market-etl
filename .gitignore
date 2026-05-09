@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Database files (generated — too large for git)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Raw data snapshots (generated each run)
+raw_data/snapshot_*.json
+raw_data/raw_games_api.json
+
+# Logs
+*.log
+pipeline_runs.log
